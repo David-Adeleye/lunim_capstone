@@ -4,7 +4,7 @@ from notion_client import Client
 from dotenv import load_dotenv
 import os
 from typing import List
-from css_engine.engine import Signal
+from mss_engine.engine import Signal
 
 load_dotenv()
 

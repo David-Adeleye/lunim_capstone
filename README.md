@@ -1,4 +1,4 @@
-# CSS — Creator Signal Scoring Engine (Capstone)
+# MSS — Market Signal Scoring Engine (Capstone)
 
 A lightweight decision-support engine that ingests qualitative signals from Notion, scores and ranks them using transparent heuristics, and optionally operationalises top-priority items by pushing them into Trello for execution.
 
@@ -52,7 +52,7 @@ All scoring logic is deterministic and fully auditable.
 lunim_intelligence_engine_with_streamlit/
 │
 ├── app.py # Streamlit UI  
-├── css_engine/  
+├── mss_engine/  
 │ ├── __init__.py  
 │ ├── engine.py # Scoring logic (pure)  
 │ ├── notion_utils.py # Notion I/O  
@@ -116,7 +116,7 @@ Open: http://localhost:8501
 - Displays ranked results
 - No writes to Notion or Trello
 
-### 🚀 Run scoring + push to Trello
+### ⬆️ Push to Notion and Trello
 - Scores signals
 - Writes results back to Notion
 - Pushes Tier 1 signals to Trello Backlog
@@ -160,5 +160,5 @@ This makes demos fully repeatable.
 ## 👤 Author
 
 David Adeleye  
-MSc Applied Data Science  
-Capstone Project
+Applied Data Scientist  
+

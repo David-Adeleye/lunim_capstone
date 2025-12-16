@@ -3,7 +3,7 @@
 import requests, os
 from dotenv import load_dotenv
 from typing import List
-from css_engine.engine import Signal
+from mss_engine.engine import Signal
 
 load_dotenv()
 

@@ -8,7 +8,13 @@ wheels/
 
 # Virtual environments
 .venv
+venv/
 # Environment variables
 .env
 # Data files
 *.csv
+# OS files
+.DS_Store
+
+# Streamlit
+.streamlit/secrets.toml
